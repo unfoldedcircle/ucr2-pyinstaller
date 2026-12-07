@@ -3,6 +3,7 @@ pyinstaller~=6.22.3
 # Common dependencies of our Python integrations.
 # Pre-installing them in the builder image allows much faster builds on amd64
 # machines with qemu arm64 emulation. This saves up to 20 min of build times!
+# Attention: pyee 14.0.0 dropped support for Python 3.11! https://github.com/jfhbrook/pyee/blob/main/CHANGELOG.md#20260812-version-1400
 pyee~=13.0.1
 websockets~=17.4
 zeroconf~=0.154
