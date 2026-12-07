@@ -9,6 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## 0.8.1 - 2026-12-07
+### Changed
+- Update GitHub Actions dependencies ([#46](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/46), [#47](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/47)).
+- Update pillow requirement from ~=12.3.0 to ~=13.0.0 ([#36](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/36)).
+- Update websockets requirement from ~=17.2 to ~=17.4 ([#42](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/42)).
+- Update pychromecast requirement from ~=14.0.10 to ~=14.1.0 ([#43](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/43)).
+- Update zeroconf requirement from ~=0.151 to ~=0.154 ([#44](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/44)).
+- Remove the --onefile argument ([#45](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/45)).
+
 ## 0.8.0 - 2026-10-19
 ### Changed
 - Update GitHub Actions dependencies and improve CI workflow ([#11](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/11), [#14](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/14), [#15](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/15), [#17](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/17), [#24](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/24), [#27](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/27), [#28](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/28), [#30](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/30), [#31](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/31), [#34](https://github.com/unfoldedcircle/ucr2-pyinstaller/pull/34)).
